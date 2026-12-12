@@ -24,6 +24,8 @@ flowchart LR
     BROKER -- "WebSocket Push" --> UI
     UI -- "Publish Commands\ncoldchain/{id}/cmd" --> BROKER
     BROKER -- "Subscribe (QoS 1)" --> MCU
+```
+
 ## Demo & Evidence
 
 ### Wokwi ESP32 Simulation Circuit
