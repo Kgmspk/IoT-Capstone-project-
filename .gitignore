@@ -1,0 +1,17 @@
+# Secrets & credentials (never commit)
+secrets.h
+firmware/secrets.h
+.env
+*.env
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Build artifacts
+.pio/
+build/
+*.bin
+*.elf
